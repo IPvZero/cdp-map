@@ -1,4 +1,3 @@
 ---
-
 cisco_group:
-    platform: 'ios'
+  platform: cisco_ios
